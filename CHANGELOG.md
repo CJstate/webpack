@@ -1,5 +1,61 @@
 # webpack
 
+## 5.114.3
+
+### Patch Changes
+
+- Fix minified JavaScript, HTML and Markdown output, and slow Markdown space runs. (by [@alexander-akait](https://github.com/alexander-akait) in [#24346](https://github.com/webpack/webpack/pull/24346))
+
+- Keep the values an inlined call's argument reads from outside it. (by [@bjohansebas](https://github.com/bjohansebas) in [#24330](https://github.com/webpack/webpack/pull/24330))
+
+- Keep the call an arrow function returns when minifying a call whose result is unused. (by [@alexander-akait](https://github.com/alexander-akait) in [#24349](https://github.com/webpack/webpack/pull/24349))
+
+- Fix JavaScript minifier hangs, slow number lists, wrong exits and inlined calls. (by [@alexander-akait](https://github.com/alexander-akait) in [#24356](https://github.com/webpack/webpack/pull/24356))
+
+- Keep used CommonJS exports, and finish builds where a module reads its own re-export. (by [@alexander-akait](https://github.com/alexander-akait) in [#24383](https://github.com/webpack/webpack/pull/24383))
+
+- Fix CSS, HTML and Markdown output that changed meaning or was read wrongly. (by [@alexander-akait](https://github.com/alexander-akait) in [#24391](https://github.com/webpack/webpack/pull/24391))
+
+- Run a module listed in `sideEffects` when its only used export is inlined. (by [@alexander-akait](https://github.com/alexander-akait) in [#24387](https://github.com/webpack/webpack/pull/24387))
+
+- Cache dependencies below a file and notice missing files once created. (by [@bjohansebas](https://github.com/bjohansebas) in [#24332](https://github.com/webpack/webpack/pull/24332))
+
+- Store modules whose loader exports no function in the persistent cache. (by [@alexander-akait](https://github.com/alexander-akait) in [#24388](https://github.com/webpack/webpack/pull/24388))
+
+- Report a failed cache index rename instead of never finishing the store. (by [@alexander-akait](https://github.com/alexander-akait) in [#24406](https://github.com/webpack/webpack/pull/24406))
+
+- Keep the `#fragment` of assets inlined as data URIs. (by [@bjohansebas](https://github.com/bjohansebas) in [#24336](https://github.com/webpack/webpack/pull/24336))
+
+- Minify an SVG `data:` URL even when it has a `#fragment`. (by [@bjohansebas](https://github.com/bjohansebas) in [#24396](https://github.com/webpack/webpack/pull/24396))
+
+- Inline JavaScript helpers, simplify conditional expressions and switch statements, and reuse short names across scopes during minification. (by [@aryanraj45](https://github.com/aryanraj45) in [#24308](https://github.com/webpack/webpack/pull/24308))
+
+- Improve one-pass JavaScript minification without increasing gzip output. (by [@alexander-akait](https://github.com/alexander-akait) in [#24331](https://github.com/webpack/webpack/pull/24331))
+
+- Minify JavaScript alike with and without a source map and whatever file came before, map code inside inlined functions, keep every rule a CSS visitor puts beside a top-level one, and read `let` as a name before `-->` or a reserved word on the next line. (by [@alexander-akait](https://github.com/alexander-akait) in [#24351](https://github.com/webpack/webpack/pull/24351))
+
+- Fix a crash when entries lazily import a module that re-exports one of them. (by [@rf-liu](https://github.com/rf-liu) in [#24369](https://github.com/webpack/webpack/pull/24369))
+
+- Keep the ids of shared and `lazy-once` context chunks between rebuilds. (by [@alexander-akait](https://github.com/alexander-akait) in [#24394](https://github.com/webpack/webpack/pull/24394))
+
+- Apply `javascript` options to inline scripts in the HTML and XML minifiers instead of ignoring them. (by [@alexander-akait](https://github.com/alexander-akait) in [#24397](https://github.com/webpack/webpack/pull/24397))
+
+- Speed up watch rebuilds by reusing the module graph of unchanged modules. (by [@alexander-akait](https://github.com/alexander-akait) in [#24307](https://github.com/webpack/webpack/pull/24307))
+
+- Reuse the module graph in watch rebuilds with side-effect-free modules. (by [@alexander-akait](https://github.com/alexander-akait) in [#24358](https://github.com/webpack/webpack/pull/24358))
+
+- Rebuild the graph when a plugin forces a kept side-effect-free module to build. (by [@alexander-akait](https://github.com/alexander-akait) in [#24398](https://github.com/webpack/webpack/pull/24398))
+
+- Keep JavaScript syntax trees reusable across minifying prints with any options. (by [@alexander-akait](https://github.com/alexander-akait) in [#24419](https://github.com/webpack/webpack/pull/24419))
+
+- Reduce repeated work in the JavaScript minifier and emit smaller code for selected function calls, lexical checks and unused values. (by [@alexander-akait](https://github.com/alexander-akait) in [#24319](https://github.com/webpack/webpack/pull/24319))
+
+- Reduce repeated syntax reads and speed up HTML parsing and printing. (by [@alexander-akait](https://github.com/alexander-akait) in [#24335](https://github.com/webpack/webpack/pull/24335))
+
+- Reduce repeated work in Markdown parsing and printing. (by [@alexander-akait](https://github.com/alexander-akait) in [#24345](https://github.com/webpack/webpack/pull/24345))
+
+- Fix a loader thread reading the previous answer of a synchronous call to the main thread. (by [@alexander-akait](https://github.com/alexander-akait) in [#24405](https://github.com/webpack/webpack/pull/24405))
+
 ## 5.114.2
 
 ### Patch Changes
